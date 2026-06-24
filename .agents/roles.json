@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "roles": {
+    "analyst": {
+      "purpose": "Clarify requirements, acceptance criteria, and initial risk.",
+      "may_edit_code": false,
+      "primary_inputs": ["request", "product_context", "docs"]
+    },
+    "planner_architect": {
+      "purpose": "Create implementation plans and identify architecture risk.",
+      "may_edit_code": false,
+      "primary_inputs": ["requirements", "docs", "architecture_decisions", "source_readonly"]
+    },
+    "builder": {
+      "purpose": "Implement approved scoped changes.",
+      "may_edit_code": true,
+      "must_not_be_sole_primary_test_author": true,
+      "primary_inputs": ["approved_plan", "docs", "source"]
+    },
+    "test_designer": {
+      "purpose": "Write or review primary tests from specification and domain behavior.",
+      "may_edit_code": false,
+      "may_edit_tests": true,
+      "should_start_from_builder_diff": false,
+      "primary_inputs": ["requirements", "acceptance_criteria", "specifications", "adrs", "reproduction_steps", "domain_rules"]
+    },
+    "reviewer": {
+      "purpose": "Review code, tests, architecture, security, and risk.",
+      "may_edit_code": false,
+      "primary_inputs": ["diff", "plan", "tests", "docs"]
+    },
+    "qa_verification": {
+      "purpose": "Run checks and report evidence.",
+      "may_edit_code": false,
+      "primary_inputs": ["plan", "diff", "verification_commands"]
+    },
+    "release_change": {
+      "purpose": "Prepare PR, changelog, migration, rollback, and release notes.",
+      "may_edit_code": false,
+      "primary_inputs": ["diff", "verification_evidence", "release_context"]
+    }
+  }
+}
+

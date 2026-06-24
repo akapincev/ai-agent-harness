@@ -1,0 +1,16 @@
+# Local IDE state
+.idea/
+.vscode/
+
+# Codex and local agent runtime state
+.superpowers/
+
+# OS noise
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary output
+*.log
+tmp/
+temp/
+

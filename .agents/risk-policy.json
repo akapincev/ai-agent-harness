@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "planning_required_for_all_work": true,
+  "risk_levels": {
+    "low": {
+      "approval_before_implementation": false,
+      "approval_before_merge": true,
+      "plan_required": "short",
+      "examples": ["documentation update", "minor localized fix", "test addition"]
+    },
+    "medium": {
+      "approval_before_implementation": true,
+      "approval_before_merge": true,
+      "plan_required": "visible",
+      "examples": ["multi-module change", "public API behavior change", "build change", "dependency change"]
+    },
+    "high": {
+      "approval_before_implementation": true,
+      "approval_before_merge": true,
+      "plan_required": "formal",
+      "additional_artifacts": ["ADR", "security review", "migration plan", "release plan"],
+      "examples": ["auth change", "production data change", "infrastructure change", "architecture decision", "compliance-relevant change"]
+    }
+  },
+  "human_owned_actions": [
+    "merge_to_protected_branch",
+    "release",
+    "deploy",
+    "access_secrets",
+    "mutate_production_data",
+    "approve_high_risk_plan"
+  ]
+}
+
