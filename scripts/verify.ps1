@@ -15,6 +15,7 @@ $requiredPaths = @(
   'docs/workflows/architecture-decision.md',
   'docs/quality/mechanical-gates.md',
   'docs/security/agent-security.md',
+  'docs/operations/agent-invocation-rules.md',
   'docs/operations/release-change-management.md',
   'docs/plans/README.md',
   '.agents/roles.json',

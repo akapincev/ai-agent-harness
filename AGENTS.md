@@ -11,10 +11,11 @@ Core rule:
 Before changing code or documentation, read:
 
 1. `docs/README.md`
-2. The relevant workflow in `docs/workflows/`
-3. `docs/quality/mechanical-gates.md`
-4. `docs/security/agent-security.md`
-5. Any relevant ADR in `docs/architecture/decisions/`
+2. `docs/operations/agent-invocation-rules.md`
+3. The relevant workflow in `docs/workflows/`
+4. `docs/quality/mechanical-gates.md`
+5. `docs/security/agent-security.md`
+6. Any relevant ADR in `docs/architecture/decisions/`
 
 ## Planning Rule
 
@@ -37,6 +38,8 @@ The agent that writes production code must not be the sole author of the primary
 Project-scoped Codex custom agents live in `.codex/agents/`.
 
 The `.agents/` directory contains neutral policy metadata for this harness. The `.codex/agents/` directory contains the actual Codex custom agent definitions used for spawned subagent sessions.
+
+When spawning subagents, use the custom agent profile as the role definition and pass only task-specific context in the invocation prompt. See `docs/operations/agent-invocation-rules.md`.
 
 ## Verification
 

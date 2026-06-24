@@ -8,6 +8,7 @@ The harness is not a custom runtime. It is a set of durable repository conventio
 - `docs/workflows/` defines repeatable workflows.
 - `docs/quality/` defines mechanical gates.
 - `docs/security/` defines security and approval constraints.
+- `docs/operations/agent-invocation-rules.md` defines how custom agents are selected and invoked.
 - `.agents/` contains neutral machine-readable role and risk policies.
 - `.codex/agents/` contains project-scoped Codex custom agent definitions.
 - `scripts/verify.ps1` provides the local verification entry point.
