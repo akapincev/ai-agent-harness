@@ -8,7 +8,8 @@ The harness is not a custom runtime. It is a set of durable repository conventio
 - `docs/workflows/` defines repeatable workflows.
 - `docs/quality/` defines mechanical gates.
 - `docs/security/` defines security and approval constraints.
-- `.agents/` contains machine-readable role and risk policies.
+- `.agents/` contains neutral machine-readable role and risk policies.
+- `.codex/agents/` contains project-scoped Codex custom agent definitions.
 - `scripts/verify.ps1` provides the local verification entry point.
 
 ## Operating Layers
@@ -30,4 +31,3 @@ Create an ADR when a change introduces or modifies:
 - Security, authentication, deployment, or observability strategy
 - Cross-team or multi-project behavior
 - Exceptions to existing architecture rules
-

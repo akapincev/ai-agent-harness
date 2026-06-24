@@ -19,6 +19,13 @@ $requiredPaths = @(
   'docs/plans/README.md',
   '.agents/roles.json',
   '.agents/risk-policy.json',
+  '.codex/agents/analyst.toml',
+  '.codex/agents/planner-architect.toml',
+  '.codex/agents/builder.toml',
+  '.codex/agents/test-designer.toml',
+  '.codex/agents/reviewer.toml',
+  '.codex/agents/qa-verification.toml',
+  '.codex/agents/release-change.toml',
   '.github/pull_request_template.md'
 )
 
@@ -41,5 +48,9 @@ if ($agentsGuide -notmatch 'The agent that writes production code must not be th
   throw 'AGENTS.md must include role separation for code and primary tests.'
 }
 
-Write-Host "All harness files are present and policy JSON is valid."
+$codexAgentFiles = Get-ChildItem '.codex/agents' -Filter '*.toml'
+if ($codexAgentFiles.Count -lt 7) {
+  throw 'Expected at least 7 Codex custom agent files under .codex/agents.'
+}
 
+Write-Host "All harness files are present and policy JSON is valid."

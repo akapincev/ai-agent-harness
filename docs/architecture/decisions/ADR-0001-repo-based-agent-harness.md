@@ -18,6 +18,7 @@ The first harness version consists of:
 - Short `AGENTS.md`
 - Durable documentation under `docs/`
 - Machine-readable role and risk policies under `.agents/`
+- Codex custom agent definitions under `.codex/agents/`
 - Local verification script under `scripts/`
 - PR template for evidence and approvals
 
@@ -44,4 +45,3 @@ After the first pilot, evaluate whether to add:
 - Central trace collection
 - Automated policy validation
 - Project templates
-

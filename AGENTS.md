@@ -32,6 +32,12 @@ The agent that writes production code must not be the sole author of the primary
 - Test Designer Agent writes or reviews primary acceptance tests from requirements, acceptance criteria, specs, ADRs, reproduction steps, and domain rules.
 - QA / Verification Agent runs checks and reports evidence.
 
+## Codex Custom Agents
+
+Project-scoped Codex custom agents live in `.codex/agents/`.
+
+The `.agents/` directory contains neutral policy metadata for this harness. The `.codex/agents/` directory contains the actual Codex custom agent definitions used for spawned subagent sessions.
+
 ## Verification
 
 Run the local verification harness before claiming completion:
@@ -52,4 +58,3 @@ Agents must not perform these actions without explicit human approval:
 - Access secrets
 - Execute destructive commands outside the approved workspace
 - Implement high-risk changes without approved plan
-

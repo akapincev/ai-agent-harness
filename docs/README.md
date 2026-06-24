@@ -12,10 +12,11 @@ This directory is the durable knowledge base for agent-assisted software develop
 - `security/agent-security.md`: agent security and tool-use rules.
 - `operations/release-change-management.md`: release, rollback, and change management rules.
 - `plans/`: temporary or task-specific implementation plans.
+- `.codex/agents/`: Codex custom agent definitions.
+- `.agents/`: neutral machine-readable harness policies.
 
 ## Repository Truth Rule
 
 Chat history is working context, not durable truth.
 
 Promote durable decisions, workflow rules, architecture constraints, security requirements, and operational knowledge into this documentation tree.
-
